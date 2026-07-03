@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bernie Boland's Birthday Dinner</title>
+  <meta name="description" content="Guest-facing menu website for Bernie Boland's Birthday Dinner." />
+  <meta property="og:title" content="Bernie Boland's Birthday Dinner" />
+  <meta property="og:description" content="A celebratory dinner menu featuring charcuterie, bean salad, aged ribeye, portobello steak, and ice cream cake." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow glow-one" aria-hidden="true"></div>
+  <div class="ambient-glow glow-two" aria-hidden="true"></div>
+  <div id="top" class="scroll-anchor" tabindex="-1" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Bernie Boland's Birthday Dinner home">
+        <span class="brand-mark">BB</span>
+        <span class="brand-text">Boland Birthday Dinner</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle menu</span>
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#welcome">Welcome</a>
+        <a href="#menu">Menu</a>
+        <a href="#toast">Toast</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="welcome" aria-labelledby="hero-title">
+      <div class="hero-inner section-width">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">A birthday celebration for</p>
+          <h1 id="hero-title">Bernie<br />Boland</h1>
+          <p class="hero-subtitle">An elegant steakhouse-style dinner, a table full of favourites, and one very important guest of honour.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">View Tonight’s Menu</a>
+            <button class="button secondary" type="button" id="printBtn">Print Menu</button>
+          </div>
+        </div>
+
+        <aside class="reservation-card reveal" aria-label="Dinner highlights">
+          <p class="card-kicker">Tonight’s table</p>
+          <div class="reservation-line">
+            <span>Occasion</span>
+            <strong>Bernie’s Birthday</strong>
+          </div>
+          <div class="reservation-line">
+            <span>Style</span>
+            <strong>Steakhouse Celebration</strong>
+          </div>
+          <div class="reservation-line">
+            <span>Finale</span>
+            <strong>Ice Cream “Cake”</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="intro section-width reveal" aria-label="Dinner introduction">
+      <p class="script-line">Welcome to the Boland Birthday Dinner</p>
+      <h2>Raise a glass, grab a plate, and celebrate Bernie.</h2>
+      <p>A warm, polished dinner menu for guests, featuring a generous grazing board, a bright appetizer, a classic ribeye main, a vegetarian feature, and a birthday dessert worth remembering.</p>
+    </section>
+
+    <section class="menu-section section-width" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Tonight’s Menu</p>
+        <h2 id="menu-title">The Courses</h2>
+      </div>
+
+      <div class="course-list">
+        <article class="course-card reveal">
+          <div class="course-meta">
+            <span class="course-number">I</span>
+            <span class="course-label">Starter</span>
+          </div>
+          <div class="course-content">
+            <h3>Charcuterie Board</h3>
+            <p>An abundant board of crackers, cheeses, fruit, and meats, arranged for grazing and conversation.</p>
+          </div>
+        </article>
+
+        <article class="course-card reveal">
+          <div class="course-meta">
+            <span class="course-number">II</span>
+            <span class="course-label">Appetizer</span>
+          </div>
+          <div class="course-content">
+            <h3>Bean Salad</h3>
+            <p>A bright chilled salad with a tangy finish and cracked pepper.</p>
+          </div>
+        </article>
+
+        <article class="course-card feature reveal">
+          <div class="course-meta">
+            <span class="course-number">III</span>
+            <span class="course-label">Main</span>
+          </div>
+          <div class="course-content">
+            <h3>12 oz Ribeye Steak, 30-Day Aged</h3>
+            <p>Grass-fed ribeye served with peppercorn sauce, parmesan lemon asparagus, and Tyson Famous Mashed Potatoes.</p>
+          </div>
+        </article>
+
+        <article class="course-card reveal" id="vegetarian">
+          <div class="course-meta">
+            <span class="course-number">IV</span>
+            <span class="course-label">Vegetarian Option</span>
+          </div>
+          <div class="course-content">
+            <h3>Portobello Mushroom Steak</h3>
+            <p>A savoury vegetarian main with a smoky, steakhouse-style finish.</p>
+          </div>
+        </article>
+
+        <article class="course-card reveal">
+          <div class="course-meta">
+            <span class="course-number">V</span>
+            <span class="course-label">Dessert</span>
+          </div>
+          <div class="course-content">
+            <h3>Ice Cream “Cake”</h3>
+            <p>A playful birthday finale, chilled, sweet, and selected in honour of the occasion.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="spotlight section-width reveal" aria-labelledby="spotlight-title">
+      <div>
+        <p class="eyebrow">Main Event</p>
+        <h2 id="spotlight-title">A classic birthday steak dinner.</h2>
+      </div>
+      <p>Rich ribeye, creamy peppercorn sauce, bright asparagus, and famously fluffy mashed potatoes — the kind of plate that deserves a slow evening and good company.</p>
+    </section>
+
+    <section class="toast section-width" id="toast" aria-labelledby="toast-title">
+      <div class="toast-card reveal">
+        <p class="script-line">A toast</p>
+        <h2 id="toast-title">To Bernie</h2>
+        <p>For the stories, the laughs, the appetite, and the memories made around the table. Happy Birthday, Bernie.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-width">
+    <p>Bernie Boland’s Birthday Dinner · Designed for a night of good food and better company.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
